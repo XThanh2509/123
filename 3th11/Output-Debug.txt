@@ -1,0 +1,8 @@
+﻿The thread 0x2120 has exited with code 259 (0x103).
+'3th11.vshost.exe' (CLR v4.0.30319: 3th11.vshost.exe): Loaded 'D:\xthah.c#\3th11\3th11\bin\Debug\3th11.exe'. Symbols loaded.
+'3th11.vshost.exe' (CLR v4.0.30319: 3th11.vshost.exe): Loaded 'C:\Windows\Microsoft.Net\assembly\GAC_MSIL\System.Configuration\v4.0_4.0.0.0__b03f5f7f11d50a3a\System.Configuration.dll'. Skipped loading symbols. Module is optimized and the debugger option 'Just My Code' is enabled.
+A first chance exception of type 'System.FormatException' occurred in mscorlib.dll
+The thread 0x18b8 has exited with code 259 (0x103).
+The thread 0x1ce8 has exited with code 259 (0x103).
+The program '[7996] 3th11.vshost.exe: Program Trace' has exited with code 0 (0x0).
+The program '[7996] 3th11.vshost.exe' has exited with code 0 (0x0).

@@ -1,0 +1,5 @@
+D:\xthah.c#\haha\haha\bin\Debug\haha.exe.config
+D:\xthah.c#\haha\haha\obj\Debug\haha.csprojResolveAssemblyReference.cache
+D:\xthah.c#\haha\haha\obj\Debug\haha.Form1.resources
+D:\xthah.c#\haha\haha\obj\Debug\haha.Properties.Resources.resources
+D:\xthah.c#\haha\haha\obj\Debug\haha.csproj.GenerateResource.Cache

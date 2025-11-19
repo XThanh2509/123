@@ -1,0 +1,8 @@
+D:\xthah.c#\hehe\hehe\bin\Debug\hehe.exe.config
+D:\xthah.c#\hehe\hehe\bin\Debug\hehe.exe
+D:\xthah.c#\hehe\hehe\bin\Debug\hehe.pdb
+D:\xthah.c#\hehe\hehe\obj\Debug\hehe.Form1.resources
+D:\xthah.c#\hehe\hehe\obj\Debug\hehe.Properties.Resources.resources
+D:\xthah.c#\hehe\hehe\obj\Debug\hehe.csproj.GenerateResource.Cache
+D:\xthah.c#\hehe\hehe\obj\Debug\hehe.exe
+D:\xthah.c#\hehe\hehe\obj\Debug\hehe.pdb

@@ -1,0 +1,5 @@
+D:\xthah.c#\may\may\bin\Debug\may.exe.config
+D:\xthah.c#\may\may\obj\Debug\may.csprojResolveAssemblyReference.cache
+D:\xthah.c#\may\may\obj\Debug\may.Form1.resources
+D:\xthah.c#\may\may\obj\Debug\may.Properties.Resources.resources
+D:\xthah.c#\may\may\obj\Debug\may.csproj.GenerateResource.Cache

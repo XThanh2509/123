@@ -1,0 +1,9 @@
+D:\xthah.c#\maytinh2\maytinh2\bin\Debug\maytinh2.exe.config
+D:\xthah.c#\maytinh2\maytinh2\bin\Debug\maytinh2.exe
+D:\xthah.c#\maytinh2\maytinh2\bin\Debug\maytinh2.pdb
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.csprojResolveAssemblyReference.cache
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.Form1.resources
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.Properties.Resources.resources
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.csproj.GenerateResource.Cache
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.exe
+D:\xthah.c#\maytinh2\maytinh2\obj\Debug\maytinh2.pdb

@@ -1,0 +1,9 @@
+D:\xthah.c#\3th11\3th11\bin\Debug\3th11.exe.config
+D:\xthah.c#\3th11\3th11\bin\Debug\3th11.exe
+D:\xthah.c#\3th11\3th11\bin\Debug\3th11.pdb
+D:\xthah.c#\3th11\3th11\obj\Debug\3th11.csprojResolveAssemblyReference.cache
+D:\xthah.c#\3th11\3th11\obj\Debug\_3th11.Form1.resources
+D:\xthah.c#\3th11\3th11\obj\Debug\_3th11.Properties.Resources.resources
+D:\xthah.c#\3th11\3th11\obj\Debug\3th11.csproj.GenerateResource.Cache
+D:\xthah.c#\3th11\3th11\obj\Debug\3th11.exe
+D:\xthah.c#\3th11\3th11\obj\Debug\3th11.pdb
